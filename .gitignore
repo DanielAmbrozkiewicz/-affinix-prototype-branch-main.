@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local caches and tooling
+.turbo/
+.vercel/
+.swc/
+coverage/
+
+# OS/editor files
+.DS_Store
+*.pem
+
+# Codex/local scratch artefacts
+work/
+outputs/
